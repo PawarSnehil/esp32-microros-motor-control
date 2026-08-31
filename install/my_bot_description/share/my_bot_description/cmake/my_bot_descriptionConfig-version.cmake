@@ -1,0 +1,1 @@
+/home/sathwik/micro-ros_motors_dc/build/my_bot_description/ament_cmake_core/my_bot_descriptionConfig-version.cmake

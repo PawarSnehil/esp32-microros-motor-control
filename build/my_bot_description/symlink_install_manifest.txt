@@ -1,0 +1,17 @@
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/launch/display.launch.py
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/urdf/my_bot.urdf.xacro
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/ament_index/resource_index/package_run_dependencies/my_bot_description
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/ament_index/resource_index/parent_prefix_path/my_bot_description
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/environment/ament_prefix_path.sh
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/environment/ament_prefix_path.dsv
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/environment/path.sh
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/environment/path.dsv
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/local_setup.bash
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/local_setup.sh
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/local_setup.zsh
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/local_setup.dsv
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/package.dsv
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/ament_index/resource_index/packages/my_bot_description
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/cmake/my_bot_descriptionConfig.cmake
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/cmake/my_bot_descriptionConfig-version.cmake
+/home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/package.xml

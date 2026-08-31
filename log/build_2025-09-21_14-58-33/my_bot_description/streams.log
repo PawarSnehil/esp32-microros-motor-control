@@ -1,0 +1,23 @@
+[0.009s] Invoking command in '/home/sathwik/micro-ros_motors_dc/build/my_bot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sathwik/ws_moveit2/install/moveit_configs_utils:/home/sathwik/ws_moveit2/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --build /home/sathwik/micro-ros_motors_dc/build/my_bot_description -- -j24 -l24
+[0.045s] Invoked command in '/home/sathwik/micro-ros_motors_dc/build/my_bot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sathwik/ws_moveit2/install/moveit_configs_utils:/home/sathwik/ws_moveit2/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --build /home/sathwik/micro-ros_motors_dc/build/my_bot_description -- -j24 -l24
+[0.052s] Invoking command in '/home/sathwik/micro-ros_motors_dc/build/my_bot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sathwik/ws_moveit2/install/moveit_configs_utils:/home/sathwik/ws_moveit2/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --install /home/sathwik/micro-ros_motors_dc/build/my_bot_description
+[0.059s] -- Install configuration: ""
+[0.059s] -- Execute custom install script
+[0.059s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/launch/display.launch.py
+[0.060s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/urdf/my_bot.urdf.xacro
+[0.060s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/ament_index/resource_index/package_run_dependencies/my_bot_description
+[0.060s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/ament_index/resource_index/parent_prefix_path/my_bot_description
+[0.060s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/environment/ament_prefix_path.sh
+[0.060s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/environment/ament_prefix_path.dsv
+[0.060s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/environment/path.sh
+[0.060s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/environment/path.dsv
+[0.060s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/local_setup.bash
+[0.060s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/local_setup.sh
+[0.060s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/local_setup.zsh
+[0.060s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/local_setup.dsv
+[0.060s] -- Symlinking: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/package.dsv
+[0.066s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/ament_index/resource_index/packages/my_bot_description
+[0.066s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/cmake/my_bot_descriptionConfig.cmake
+[0.066s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/cmake/my_bot_descriptionConfig-version.cmake
+[0.066s] -- Up-to-date symlink: /home/sathwik/micro-ros_motors_dc/install/my_bot_description/share/my_bot_description/package.xml
+[0.067s] Invoked command in '/home/sathwik/micro-ros_motors_dc/build/my_bot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/sathwik/ws_moveit2/install/moveit_configs_utils:/home/sathwik/ws_moveit2/install/launch_param_builder:/opt/ros/humble /usr/bin/cmake --install /home/sathwik/micro-ros_motors_dc/build/my_bot_description
