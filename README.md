@@ -1,6 +1,25 @@
-# ESP32 Micro-ROS DC Motors Control
+# ESP32 motor control with micro-ROS
 
-## Overview
+What happens when velocity commands stop arriving? I built a C++ test to follow a 60 RPM step through a simulated encoder, a command dropout and a 32-bit clock wrap.
+
+![A simulated motor follows a 60 RPM step until the watchdog clears the target at 2.79 seconds](bench/response.svg)
+
+The watchdog clears the command after one second without an update. The simulated shaft takes longer to slow down. Between 1.1 and 1.8 seconds the mean signed error was 0.03 RPM, while the mean absolute error was 0.38 RPM. The difference matters because positive and negative errors cancel.
+
+## Run the simulation
+
+```sh
+cd bench
+g++ -std=c++17 -Wall -Wextra step.cpp -o step
+./step
+python3 plot.py
+```
+
+The test needs no serial connection. [Test assumptions](bench/README.md) · [Sampled telemetry](bench/telemetry.csv) · [Watchdog logic](bench/drive.hpp)
+
+## Hardware setup
+
+The instructions below describe the original hardware project. The simulated results above give no measurement of physical motor accuracy.
 
 This project enables control of DC motors using ESP32 microcontroller with micro-ROS over USB serial connection. The system integrates with ROS 2 for robot visualization and teleoperation.
 
